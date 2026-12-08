@@ -1,7 +1,7 @@
 export const experienceData = [
     {
         id: 1,
-        company: 'CaaStle',
+        company: 'BOSONIQUE®',
         jobtitle: 'Software Engineer Intern',
         startYear: 'May 2024',
         endYear: 'July 2024'
